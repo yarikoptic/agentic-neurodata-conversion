@@ -329,3 +329,10 @@ convention = "google"
 add_ignore = ["D100", "D104", "D107", "D212"]  # Missing docstrings, D212: Multi-line docstring summary
 match = "(?!test_).*\\.py"
 match_dir = "^(?!tests|migrations).*"
+
+[tool.codespell]
+# Ref: https://github.com/codespell-project/codespell#using-a-config-file
+skip = '.git*'
+check-hidden = true
+# ignore-regex = ''
+ignore-words-list = 'nd'
