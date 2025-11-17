@@ -79,6 +79,12 @@ repos:
         pass_filenames: false
         always_run: false  # Only run when Python files change
         files: ^(agentic_neurodata_conversion|tests)/.*\.py$
+  
+  - repo: https://github.com/codespell-project/codespell
+    # Configuration for codespell is in .pre-commit-config.yaml
+    rev: v2.4.1
+    hooks:
+    - id: codespell
 
 # Configuration for specific hooks
 default_language_version:
@@ -111,3 +117,4 @@ fail_fast: false
 
 # Minimum pre-commit version required
 minimum_pre_commit_version: '3.0.0'
+  
